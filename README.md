@@ -58,7 +58,7 @@ The site uses system fonts and a locally stored portrait. It has no third-party 
 
 ## Content sources
 
-Public records were checked on 11 November 2026. The owner confirmed the display name **Gent Ymeri**, the general title **Researcher**, a completed PhD, and interest in postdoctoral or other research positions. No specific current employment title is displayed.
+Public records were checked on 11 November 2026. The owner confirmed the display name **Gent Ymeri**, the general title **Researcher**, a completed PhD, and interest in industry roles, academic research positions, and postdoctoral opportunities. No specific current employment title is displayed.
 
 - [Malmö University profile](https://mau.se/en/persons/gent.ymeri/) — research interests, contact, university portrait. The portrait remains subject to its original rights; no general image licence is asserted here.
 - [DiVA publication record](https://mau.diva-portal.org/smash/person.jsf?pid=authority-person%3A101179) — publication metadata, thesis title, defence date, supervisors, licentiate thesis.
