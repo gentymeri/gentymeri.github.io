@@ -67,5 +67,6 @@ Public records were checked on 11 November 2026. The owner confirmed the display
 - [ParkApp protocol](https://doi.org/10.1136/bmjopen-2023-077766) and [IVA's 100 List](https://www.iva.se/en/what-iva-does/distinctions/ivas-100-lista-eng/parkapp/).
 - [Mobistudy](https://mobistudy.org/) and [Edinburgh's publication record](https://www.research.ed.ac.uk/en/publications/mobistudy-mobile-based-platform-independent-multi-dimensional-dat/).
 - [Malmö University feature](https://mau.se/en/news/home-monitoring-of-Parkinsons-disease-symptoms-could-improve-care/) and [SVT coverage](https://www.svt.se/nyheter/lokalt/skane/forskning-ai-kan-hora-om-du-har-parkinsons-sjukdom).
+- [Vetenskap och Hälsa coverage](https://www.vetenskaphalsa.se/synliggor-symtom-vid-parkinsons-sjukdom/) — 23 June 2026, in Swedish; originally published as Malmö University news.
 
 The lived-experiences article is listed as 2026, matching the current university profile and publisher publication year; some DiVA entries show the earlier 2025 record date. This site is a selected bibliography, not a claim to list every publication.
